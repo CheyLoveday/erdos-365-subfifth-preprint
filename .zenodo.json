@@ -1,0 +1,25 @@
+{
+  "title": "A Sub-Fifth Exponent for Consecutive Powerful Numbers (repository archive)",
+  "creators": [
+    {
+      "name": "Loveday, Chey"
+    }
+  ],
+  "description": "<p>A bound of X^(792193/3973536+epsilon), and in particular O(X^0.1994), for consecutive powerful pairs. The method uses an integral cusp polynomial and an averaged shortest-vector estimate. The final count is verified in Lean.</p><p>Repository archive of the <a href=\"https://github.com/CheyLoveday/erdos-365-subfifth-preprint/releases/tag/v1.0.0-preprint\">v1.0.0-preprint</a> with the published PDF, publication source, proof notes, Lean sources, and verification records.</p><p>CC BY 4.0 covers the paper, proof notes, and original verification data. Apache 2.0 covers the original Lean and Python code. See the <a href=\"https://github.com/CheyLoveday/erdos-365-subfifth-preprint/blob/archive-v1.0.0-preprint/RIGHTS.md\">repository rights record</a> for file-level coverage.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "archive-v1.0.0-preprint",
+  "license": "other-open",
+  "keywords": [
+    "consecutive powerful numbers",
+    "Erdős problem 365",
+    "number theory",
+    "determinant method"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/CheyLoveday/erdos-365-subfifth-preprint/releases/tag/v1.0.0-preprint",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
