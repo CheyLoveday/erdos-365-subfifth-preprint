@@ -1,0 +1,52 @@
+{
+  "checked_source_sha256": "831ac1735ecce30864fd84c5e3499f213cc63ac8bb2ca2924a93dc985c512422",
+  "entry": "E365Global.Unconditional",
+  "focused_inspection_sha256": "9fdcd5ceaf16e4d519534b8c6f51533149d27caf888b7df39538cfe4418a302b",
+  "focused_run": "c1a34f6c736e3b01e54ac8ebea3cfbfa",
+  "new_lean_run": false,
+  "protected_checks": [
+    {
+      "axioms": {
+        "E365Global.Stewart.high_root_comparison": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "id": "stewartdirectroot-readback",
+      "status": "PASS"
+    },
+    {
+      "axioms": {
+        "E365Global.assigned_graph_occurrences": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "E365Global.primitive_signed_level": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "E365Global.real_count_1994": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "E365Global.real_count_unconditional": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "E365Global.stewart_through_seventeen": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "id": "unconditional-readback",
+      "status": "PASS"
+    }
+  ],
+  "selected_project_modules": 256
+}

@@ -1,0 +1,46 @@
+{
+  "authoring_commit": "69444b825a46dd749551db7d706694f3aa22ac77",
+  "authoring_files": {
+    "CITATION.cff": "67766a9e507a432abdcd322e66f1ff5a230f31368ac3030d658144a2d7938967",
+    "FORMAL_VERIFICATION.md": "8278e0589b4acacd57e5bb79421b3679eae8c8ab0b147c2b364ffa610d2f0523",
+    "LAMPORT_COMPANION.md": "f21b86423d60421c0b12408c94511b1794facc0944d4a88cc47ba60528929293",
+    "MANUSCRIPT.md": "596be12fbf682d2fa8f5888f590c92829599cd345dfe32408a79a2185721a9af",
+    "PROOF_MAP.md": "639d2c175feee8da9ef0b546ca46306c8993050e7357643dd8a19c0921e7c55c",
+    "README.md": "ed00df53ecb35264f964a2be0f6e6dad7ee73e1263c7d88476aa3b3b54c604eb",
+    "REPRODUCING.md": "e102696d3a7c71789d76d6198671215489212f9bcdf96f79f4d15c3cb62cf5e3",
+    "RIGHTS.md": "d31ff57c2a3a094f0b0bf4d4fb52db0d748f51455888a0a02a47794f0669e23f",
+    "SUPPORT.md": "6de51aeb0f910e749fd72541688b7e2368a8975eadad02a3865943aace656282",
+    "edition.json": "5f3d8fa48fe5f3ea8352b88f0ccb8f887dc6afa3ef9c39892f0cb8f1225d27df"
+  },
+  "counting_input": {
+    "commit": "e6161b09a4c8c4a18a2cc19562d4bf29cecc7e6e",
+    "files": {
+      "archive/erdos-code/var/validation/p0365-subquarter-deep-review-20261125/screened/review/FRONTIER_REVIEW.md": "78eda448d25cfd2737d2ef8ae35a0ffd1a0c23c6fb617213ffd8ccb7ffda65ca",
+      "archive/erdos-code/var/validation/p0365-subquarter-deep-review-20261125/screened/review/frontier_exact.py": "4d7e03f1e2f882f1161985bd474d0871bf26f55fba2385aa841d4dac9956e519",
+      "archive/erdos-code/var/validation/p0365-subquarter-deep-review-20261125/screened/review/frontier_global_profile.py": "be30112b2c91e3fbcb0652ec3fe3ffa10e3a7e161497b74f2a81057c6449e641",
+      "published/v1.0.3-preprint/CITATION.cff": "58b6001b0d9962303a6d45ea87ed21b65147f5814c7b6543215c727a732729cd",
+      "published/v1.0.3-preprint/LICENSE.md": "ff8a636f12789943ceae4b14a7241e412c638e45144a63ea3b7ce45591dc7dfa",
+      "published/v1.0.3-preprint/LICENSES/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "published/v1.0.3-preprint/LICENSES/CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "published/v1.0.3-preprint/source/MANUSCRIPT.md": "bff1aec21e07d86be5de4308d90f5fff0aa723fbd6900179931d03a2ab83220b",
+      "qualification/m1-87-400/PROOF.md": "5d6b19396e52d529bde8a7614e66b557e7399de9d7be9304e55862b23f275676",
+      "qualification/stewart-unconditional/receipts/unconditional/offline-inspection.json": "9fdcd5ceaf16e4d519534b8c6f51533149d27caf888b7df39538cfe4418a302b",
+      "qualification/stewart-unconditional/six-checkers/README.md": "7aa434b26de6dadc5e7167869712c17d0137e2b581c57bbbf6f03e7b5a3364ad",
+      "qualification/stewart-unconditional/six-checkers/source-manifest.json": "bfb2c59f8421147fa13f76226a3ba658dd7c6b2a5ed896d86e4a4fa0d66d4625",
+      "qualification/stewart-unconditional/six-checkers/source.tar.gz": "8163141b3de666698813b03c6a5bbe31fccacdede66b07a600bf90c3bd58c5dd",
+      "qualification/stewart-unconditional/six-checkers/stages.json": "a1be840d7b139202a7e5f2262fafc63f0c2c083ffcb41ec80e751cf0e8e3c7bb",
+      "qualification/stewart-unconditional/six-checkers/verified-checks.json": "89f4e7f3b792ce272e7790a076f22b43eec26a175dd50c2338d41f99c78dcf99"
+    }
+  },
+  "edition": "iii-sub-fifth",
+  "efra_input": {
+    "commit": "3d0ba64c8d1fa13593169dde02651f369d8e81d2",
+    "files": {
+      "docs/e365-global-exponent/RESULT.md": "1b443f68f8bba94888791105d0eb2f44442a11ea92217e309884604082000522",
+      "docs/e365-global-exponent/REVIEW.md": "3ff64ff3a7f941862d49524989652f8ed7563905c6fd1089e71e8c82100b3a15",
+      "docs/e365-global-exponent/check_budget.py": "fd45811f13f1de5fddaad5a04f8f8d1f23b69568f8724ed4bf2edc08a30edbb2",
+      "docs/e365-global-exponent/check_lattice_controls.py": "831b2527296e003d6e8c0ed4806fc8c73e1717d98c8ba582c58058c7ceed0697"
+    }
+  },
+  "stage": "private-release-candidate"
+}

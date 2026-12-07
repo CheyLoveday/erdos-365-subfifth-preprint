@@ -1,0 +1,110 @@
+[
+  {
+    "stage": "candidate-build",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 572704,
+    "memory_peak_bytes": 9989844992,
+    "retained_bytes": 579812984
+  },
+  {
+    "stage": "candidate-export",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 424209,
+    "memory_peak_bytes": 3913498624,
+    "retained_bytes": 2037147035
+  },
+  {
+    "stage": "export-inventory",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 229312,
+    "memory_peak_bytes": 1367027712,
+    "retained_bytes": 2897263719
+  },
+  {
+    "stage": "coverage",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 48120,
+    "memory_peak_bytes": 1577807872,
+    "retained_bytes": 2897331477
+  },
+  {
+    "stage": "checker-leanchecker",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 208396,
+    "memory_peak_bytes": 7919783936,
+    "retained_bytes": 2897334201
+  },
+  {
+    "stage": "checker-leanchecker-paranoid",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 258669,
+    "memory_peak_bytes": 9770008576,
+    "retained_bytes": 2897336728
+  },
+  {
+    "stage": "checker-lean4lean",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 243520,
+    "memory_peak_bytes": 8093405184,
+    "retained_bytes": 2897340135
+  },
+  {
+    "stage": "checker-nanoda",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 213989,
+    "memory_peak_bytes": 3427864576,
+    "retained_bytes": 2897342990
+  },
+  {
+    "stage": "checker-con-leche",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 65325,
+    "memory_peak_bytes": 9965068288,
+    "retained_bytes": 2897345510
+  },
+  {
+    "stage": "checker-con-ron",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 35125,
+    "memory_peak_bytes": 4950990848,
+    "retained_bytes": 2897348022
+  },
+  {
+    "stage": "upstream-check",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 903089,
+    "memory_peak_bytes": 10087010304,
+    "retained_bytes": 2897352875
+  },
+  {
+    "stage": "strict-axiom-audit",
+    "returncode": 0,
+    "complete": true,
+    "cleanup_confirmed": true,
+    "elapsed_ms": 237940,
+    "memory_peak_bytes": 1409986560,
+    "retained_bytes": 3029397548
+  }
+]

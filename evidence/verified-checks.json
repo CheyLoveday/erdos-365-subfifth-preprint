@@ -1,0 +1,26 @@
+{
+  "directory": "six-checkers-01",
+  "run_id": "05b2e32cb9e8ba2cad48d4f0f1b851ed",
+  "input_digest": "184aefecf8e1801c05396adc50fc144e797c0df44aa888b42e2d1d7b3cd4a747",
+  "source_sha256": "831ac1735ecce30864fd84c5e3499f213cc63ac8bb2ca2924a93dc985c512422",
+  "receipt_sha256": "0f03adf48019ffed77159ba8deb8cabe20bc64e8a0de64e33649a7029fc1bef9",
+  "module_count": 256,
+  "checker_names": [
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron"
+  ],
+  "axiom_audit": 0,
+  "targets": [
+    "E365Global.Stewart.high_root_comparison",
+    "E365Global.assigned_graph_occurrences",
+    "E365Global.primitive_signed_level",
+    "E365Global.real_count_1994",
+    "E365Global.real_count_unconditional",
+    "E365Global.stewart_through_seventeen"
+  ],
+  "cleanup": "CONFIRMED"
+}

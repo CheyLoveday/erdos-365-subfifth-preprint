@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the preprint using its exact version and release DOI."
+title: "A Sub-Fifth Exponent for Consecutive Powerful Numbers"
+authors:
+  - family-names: Loveday
+    given-names: Chey
+version: "1.0.0-preprint"
+url: "https://github.com/CheyLoveday/erdos-365-subfifth-preprint/releases/tag/v1.0.0-preprint"
+preferred-citation:
+  type: unpublished
+  title: "A Sub-Fifth Exponent for Consecutive Powerful Numbers"
+  authors:
+    - family-names: Loveday
+      given-names: Chey
+  year: 2026
+  version: "1.0.0-preprint"

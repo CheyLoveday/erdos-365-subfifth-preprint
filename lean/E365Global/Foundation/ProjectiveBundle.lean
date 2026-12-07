@@ -1,0 +1,15 @@
+import E365Global.Foundation.FoundationBundle
+import E365Global.Foundation.HomogeneousCharts
+import E365Global.Foundation.FixedDegreeDiscriminant
+import E365Global.Foundation.FixedDegreeDiscriminantDegreeDrop
+import E365Global.Foundation.FixedDegreeDiscriminantResultant
+import E365Global.Foundation.FixedDegreeDiscriminantSmallDegrees
+import E365Global.Foundation.SplitDiscriminant
+import E365Global.Foundation.SmallDegreeCovariance
+import E365Global.Foundation.HomogeneousDiscriminant
+import E365Global.Foundation.FixedDegreeDiscriminantSingleInfinity
+import E365Global.Foundation.ProjectiveSeparability
+import E365Global.Foundation.SmallDegreeSeparability
+
+/- Integration surface for proved prerequisites. General canonical covariance
+is not asserted merely by importing the supplied-presentation discriminant. -/
